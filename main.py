@@ -98,7 +98,7 @@ def convertColor(type:str):
 # ---------------- Ventana principal ----------------
 
 root = tk.Tk()
-root.title("Layout Tkinter")
+root.title("Proyecto C1")
 root.geometry("900x600")
 
 # Configuración del grid principal
@@ -274,6 +274,9 @@ def showHistogrma(colors,names):
 
 # ---------------- Barra Superior ----------------
 
+def creditos():
+    messagebox.showinfo("Créditos", "Hecho por: \r Juan Pablo Zorro \r Sergio Mendez \r Sofía Marín \r Sergio Palacios")
+
 top_bar = tk.Frame(root, bg="#ddd", height=50)
 top_bar.grid(row=0, column=0, columnspan=3, sticky="nsew")
 top_bar.grid_propagate(False)
@@ -295,5 +298,8 @@ btn_Ruido.grid(row=0, column=4, padx=5, pady=5)
 
 btn_Trans = tk.Button(top_bar, text="Transformaciones", command=loadTransf)
 btn_Trans.grid(row=0, column=5, padx=5, pady=5)
+
+btn_creditos = tk.Button(top_bar, text="Creditos", command=creditos)
+btn_creditos.grid(row=0, column=6, padx=5, pady=5)
 
 root.mainloop()
